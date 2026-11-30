@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,299 · **Forks**: 151 · **Open issues**: 132 · **Contributors**: 88
+- **Stars**: 4,299 · **Forks**: 152 · **Open issues**: 132 · **Contributors**: 88
 
 ## Totals (cumulative)
 
@@ -56,12 +56,21 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-05 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-10 | 48 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/taze). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.2.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -72,4 +81,4 @@ Install metadata for taze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T04:37:36Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T05:07:14Z._
