@@ -40,18 +40,27 @@ Total: **14,144** lines of code across **120** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 146 · **Open PRs**: 20 · **Closed issues**: 108 · **Open issues**: 24 · **Commits**: 500
+- **Releases**: 99 · **Merged PRs**: 146 · **Open PRs**: 21 · **Closed issues**: 108 · **Open issues**: 24 · **Commits**: 500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-07 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-12 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-04 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-06 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-08 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-13 | 48 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/taze). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.2.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -62,4 +71,4 @@ Install metadata for taze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T19:11:48Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T22:50:16Z._
