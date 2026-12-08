@@ -36,22 +36,31 @@ Total: **14,144** lines of code across **120** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,305 · **Forks**: 153 · **Open issues**: 132 · **Contributors**: 88
+- **Stars**: 4,305 · **Forks**: 152 · **Open issues**: 132 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 146 · **Open PRs**: 22 · **Closed issues**: 108 · **Open issues**: 24 · **Commits**: 500
+- **Releases**: 99 · **Merged PRs**: 145 · **Open PRs**: 22 · **Closed issues**: 108 · **Open issues**: 24 · **Commits**: 500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-08 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-10 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-12 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-17 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 48 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/taze). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.2.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -62,4 +71,4 @@ Install metadata for taze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T05:12:43Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T09:01:29Z._
