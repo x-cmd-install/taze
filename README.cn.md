@@ -24,6 +24,16 @@ x install taze
 | JavaScript | 9 | 0 | 1 | 2 |
 | Markdown | 0 | 371 | 133 | 3 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.1 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/antfu/taze>
@@ -36,22 +46,31 @@ x install taze
 
 ## 流行度
 
-- **Star**: 4,306 · **Fork**: 152 · **开放 issue**: 132 · **贡献者**: 87
+- **Star**: 4,306 · **Fork**: 152 · **开放 issue**: 133 · **贡献者**: 87
 
 ## 累计统计
 
-- **发布数**: 99 · **已合并 PR**: 145 · **开放 PR**: 22 · **已关闭 issue**: 108 · **开放 issue**: 24 · **提交数**: 500
+- **发布数**: 99 · **已合并 PR**: 145 · **开放 PR**: 22 · **已关闭 issue**: 108 · **开放 issue**: 25 · **提交数**: 500
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-19 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 48 | 0 | 0 | 0 | 0 | 0 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/taze) 上共有 **7** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.3.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -62,4 +81,4 @@ taze 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T08:34:27Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T12:02:50Z._

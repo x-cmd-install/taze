@@ -24,6 +24,16 @@ Total: **14,144** lines of code across **120** files in the top 5 languages.
 | JavaScript | 9 | 0 | 1 | 2 |
 | Markdown | 0 | 371 | 133 | 3 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.1 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/antfu/taze>
@@ -36,22 +46,31 @@ Total: **14,144** lines of code across **120** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,306 · **Forks**: 152 · **Open issues**: 132 · **Contributors**: 87
+- **Stars**: 4,306 · **Forks**: 152 · **Open issues**: 133 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 145 · **Open PRs**: 22 · **Closed issues**: 108 · **Open issues**: 24 · **Commits**: 500
+- **Releases**: 99 · **Merged PRs**: 145 · **Open PRs**: 22 · **Closed issues**: 108 · **Open issues**: 25 · **Commits**: 500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-19 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 48 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/taze). **2** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.3.0` | ✅ latest |
 
 ## Improve this data
 
@@ -62,4 +81,4 @@ Install metadata for taze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T08:34:27Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T12:02:49Z._
