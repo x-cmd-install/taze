@@ -56,21 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-18 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-20 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-22 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-27 | 48 | 0 | 0 | 0 | 0 | 0 |
-
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/taze). **2** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `21.3.0` | ✅ latest |
-| Nix unstable | `21.3.0` | ✅ latest |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 48 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for taze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T03:54:44Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:12:13Z._
