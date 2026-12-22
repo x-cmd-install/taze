@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,305 · **Forks**: 151 · **Open issues**: 134 · **Contributors**: 87
+- **Stars**: 4,305 · **Forks**: 151 · **Open issues**: 135 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 145 · **Open PRs**: 23 · **Closed issues**: 108 · **Open issues**: 26 · **Commits**: 500
+- **Releases**: 99 · **Merged PRs**: 145 · **Open PRs**: 23 · **Closed issues**: 108 · **Open issues**: 27 · **Commits**: 500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 48 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for taze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T03:06:52Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T04:51:53Z._
