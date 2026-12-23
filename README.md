@@ -14,15 +14,15 @@ x install taze
 
 ## Code insight
 
-Total: **14,144** lines of code across **120** files in the top 5 languages.
+Total: **16,244** lines of code across **128** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 8,930 | 833 | 1,382 | 99 |
-| Yaml | 4,738 | 0 | 1,221 | 4 |
-| Json | 467 | 0 | 0 | 12 |
+| TypeScript | 11,532 | 937 | 1,612 | 105 |
+| Yaml | 4,227 | 0 | 1,063 | 5 |
+| Json | 476 | 0 | 0 | 13 |
 | JavaScript | 9 | 0 | 1 | 2 |
-| Markdown | 0 | 371 | 133 | 3 |
+| Markdown | 0 | 377 | 137 | 3 |
 
 ## OpenSSF Scorecard
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v21.3.0` (2026-09-30)
-- **Last commit**: 2026-11-24
+- **Latest**: `v21.4.0` (2026-12-22)
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 4,305 · **Forks**: 151 · **Open issues**: 135 · **Contributors**: 87
+- **Stars**: 4,308 · **Forks**: 153 · **Open issues**: 135 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 145 · **Open PRs**: 23 · **Closed issues**: 108 · **Open issues**: 27 · **Commits**: 500
+- **Releases**: 100 · **Merged PRs**: 161 · **Open PRs**: 5 · **Closed issues**: 115 · **Open issues**: 20 · **Commits**: 517
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 49 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for taze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T04:51:53Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:00:21Z._
